@@ -12,8 +12,8 @@
     <link rel="manifest" href="/nila-the-seeker/game.webmanifest" />
     <link rel="apple-touch-icon" href="/nila-the-seeker/icon-180.png" />
     <link rel="icon" href="/nila-the-seeker/icon-192.png" />
-    <script type="module" crossorigin src="/nila-the-seeker/assets/index-D2nSWcgo.js"></script>
-    <link rel="stylesheet" crossorigin href="/nila-the-seeker/assets/index-bSrf1Et9.css">
+    <script type="module" crossorigin src="/nila-the-seeker/assets/index-08mj93b0.js"></script>
+    <link rel="stylesheet" crossorigin href="/nila-the-seeker/assets/index-cHCGo47T.css">
   </head>
   <body>
     <div role="alert" id="save"></div>
@@ -26,7 +26,76 @@
         </div>
         <button id="book" class="pill">Journal</button>
       </header>
-      <section><div id="scene"></div></section>
+      <div id="zoom" role="group" aria-label="Room view">
+        <button id="minus" aria-label="Zoom out">−</button>
+        <button id="home" aria-label="Reset room view" title="Reset room view">
+          1×
+        </button>
+        <button id="plus" aria-label="Zoom in">+</button>
+      </div>
+      <section aria-label="Galley">
+        <div id="scene">
+          <svg id="drawer" aria-hidden="true" viewBox="0 0 941 1672">
+            <defs>
+              <linearGradient id="wood" x2="0" y2="1">
+                <stop stop-color="#ffdfb5" />
+                <stop offset="1" stop-color="#f6bc8d" />
+              </linearGradient>
+              <linearGradient id="brass" x2="0" y2="1">
+                <stop stop-color="#fff19c" />
+                <stop offset=".5" stop-color="#f9ae36" />
+                <stop offset="1" stop-color="#bc661c" />
+              </linearGradient>
+            </defs>
+            <path
+              id="cabinet"
+              fill="#ffdab0"
+              d="M241 1025L543 1019 544 1164 257 1171 241 1121Z"
+            />
+            <path
+              id="trim"
+              fill="none"
+              stroke="#693829"
+              stroke-width="2"
+              d="M218 1148L544 1141"
+            />
+            <g
+              id="front"
+              stroke="#512e2a"
+              stroke-width="3"
+              stroke-linejoin="round"
+            >
+              <path
+                fill="url(#wood)"
+                d="M244 1024L540 1019 541 1141 244 1148Z"
+              />
+              <path stroke="#fff0bc" fill="none" d="M252 1138V1031L532 1026" />
+              <path
+                stroke="#cd875d"
+                stroke-width="1.5"
+                opacity=".5"
+                d="M262 1051l104 -3m-100 29l58 -1m102 -33l94 -3m-58 5l53 -1m-247 64l162 -3m41 -26l47 -1"
+              />
+              <path
+                fill="url(#brass)"
+                d="M357 1082C358 1046 424 1045 425 1081Z"
+              />
+              <path
+                stroke="#934a15"
+                stroke-width="2"
+                fill="none"
+                d="M363 1080C368 1054 415 1055 419 1080"
+              />
+              <path
+                stroke="#fff9bc"
+                fill="none"
+                d="M370 1073Q379 1061 395 1063"
+              />
+            </g>
+          </svg>
+          <div id="objects"></div>
+        </div>
+      </section>
       <footer>
         <button id="note" aria-live="polite" title="Dismiss message"></button>
         <div id="row">
