@@ -6,14 +6,14 @@
       name="viewport"
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
-    <title>Nila the Seeker · Room for the Tide · Galley</title>
+    <title>Nila the Seeker · Room for the Tide</title>
 
     <meta name="theme-color" content="#c2e3d5" />
     <link rel="manifest" href="/nila-the-seeker/game.webmanifest" />
     <link rel="apple-touch-icon" href="/nila-the-seeker/icon-180.png" />
     <link rel="icon" href="/nila-the-seeker/icon-192.png" />
-    <script type="module" crossorigin src="/nila-the-seeker/assets/index-pW0VxTiD.js"></script>
-    <link rel="stylesheet" crossorigin href="/nila-the-seeker/assets/index-DoR9oY2-.css">
+    <script type="module" crossorigin src="/nila-the-seeker/assets/index-C-hRKTJU.js"></script>
+    <link rel="stylesheet" crossorigin href="/nila-the-seeker/assets/index-Bkh-rgBI.css">
   </head>
   <body>
     <div role="alert" id="save"></div>
@@ -26,13 +26,6 @@
         </div>
         <button id="book" class="pill">Journal</button>
       </header>
-      <div id="zoom" role="group" aria-label="Room view">
-        <button id="minus" aria-label="Zoom out">−</button>
-        <button id="home" aria-label="Reset room view" title="Reset room view">
-          1×
-        </button>
-        <button id="plus" aria-label="Zoom in">+</button>
-      </div>
       <section aria-label="Galley">
         <div id="scene">
           <svg id="drawer" aria-hidden="true" viewBox="0 0 941 1672">
@@ -130,12 +123,35 @@
         </div>
         <button class="pill" id="back">Back</button>
       </div>
+      <div id="release">
+        <span id="version"></span>
+        <div id="zoom" role="group" aria-label="Room view">
+          <button id="minus" aria-label="Zoom out">−</button>
+          <button
+            id="home"
+            aria-label="Reset room view"
+            title="Reset room view"
+          >
+            1×
+          </button>
+          <button id="plus" aria-label="Zoom in">+</button>
+        </div>
+      </div>
+      <div id="update" role="status"></div>
+      <details id="rooms">
+        <summary>Rooms</summary>
+        <button id="galley">1 · The Galley</button>
+        <button id="garden">2 · Roof Garden</button>
+        <p>3 · Chart Room · Coming soon</p>
+        <p>4 · Bunks · Coming soon</p>
+        <p>5 · Landing · Coming soon</p>
+      </details>
       <article></article>
       <details>
         <summary>How to play</summary>
         <p>
           Drag to explore. Pinch or use + and − to zoom. Tap the zoom level to
-          return to the porthole. Select an item and tap Hint for a clue.
+          reset the view. Select an item and tap Hint for a clue.
         </p>
       </details>
       <details>
@@ -160,7 +176,8 @@
       <p><b>Nila</b>Fourteen. I counted both of us.</p>
       <p><b>Tavi</b>…Can you bring up the basil?</p>
       <form method="dialog">
-        <span>End of the galley preview</span><button class="pill">Done</button>
+        <button id="dismiss">Back</button
+        ><button class="pill" id="next">Go to Roof Garden ↑</button>
       </form>
     </dialog>
   </body>
