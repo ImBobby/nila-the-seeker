@@ -12,8 +12,8 @@
     <link rel="manifest" href="/nila-the-seeker/game.webmanifest" />
     <link rel="apple-touch-icon" href="/nila-the-seeker/icon-180.png" />
     <link rel="icon" href="/nila-the-seeker/icon-192.png" />
-    <script type="module" crossorigin src="/nila-the-seeker/assets/index-08mj93b0.js"></script>
-    <link rel="stylesheet" crossorigin href="/nila-the-seeker/assets/index-cHCGo47T.css">
+    <script type="module" crossorigin src="/nila-the-seeker/assets/index-pW0VxTiD.js"></script>
+    <link rel="stylesheet" crossorigin href="/nila-the-seeker/assets/index-DoR9oY2-.css">
   </head>
   <body>
     <div role="alert" id="save"></div>
@@ -21,7 +21,7 @@
     <main>
       <header>
         <div id="status">
-          <div><small>ROOM 1 OF 5</small><strong>The Galley</strong></div>
+          <strong>The Galley</strong>
           <span id="count" aria-live="polite"></span>
         </div>
         <button id="book" class="pill">Journal</button>
@@ -105,16 +105,39 @@
             aria-label="Hide item tray"
             aria-expanded="true"
           >
-            ⌄
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20">
+              <path
+                d="M4 7l6 6 6-6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
           </button>
+          <button id="listen" class="pill" hidden>Listen to Tavi ↑</button>
           <nav aria-label="Choose an item for a hint"></nav>
           <button id="hint" class="pill">✧ Hint</button>
         </div>
       </footer>
     </main>
-    <dialog>
-      <strong>The Galley</strong>
+    <dialog id="journal" aria-labelledby="journal-title">
+      <div class="sheet-head">
+        <div>
+          <small>THE GALLEY · ROOM 1 OF 5</small
+          ><strong id="journal-title">Nila’s journal</strong>
+        </div>
+        <button class="pill" id="back">Back</button>
+      </div>
       <article></article>
+      <details>
+        <summary>How to play</summary>
+        <p>
+          Drag to explore. Pinch or use + and − to zoom. Tap the zoom level to
+          return to the porthole. Select an item and tap Hint for a clue.
+        </p>
+      </details>
       <details>
         <summary>Install &amp; offline play</summary>
         <p id="offline" role="status">Checking offline availability…</p>
@@ -129,8 +152,16 @@
           erase it.
         </p>
       </details>
-      <button class="pill" id="back">Back</button>
       <button id="reset">Restart scene</button>
+    </dialog>
+    <dialog id="conversation" aria-labelledby="conversation-title">
+      <small id="conversation-title">FROM THE ROOF GARDEN</small>
+      <p><b>Tavi</b>Did you count yourself this time?</p>
+      <p><b>Nila</b>Fourteen. I counted both of us.</p>
+      <p><b>Tavi</b>…Can you bring up the basil?</p>
+      <form method="dialog">
+        <span>End of the galley preview</span><button class="pill">Done</button>
+      </form>
     </dialog>
   </body>
 </html>
