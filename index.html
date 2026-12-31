@@ -12,8 +12,8 @@
     <link rel="manifest" href="/nila-the-seeker/game.webmanifest" />
     <link rel="apple-touch-icon" href="/nila-the-seeker/icon-180.png" />
     <link rel="icon" href="/nila-the-seeker/icon-192.png" />
-    <script type="module" crossorigin src="/nila-the-seeker/assets/index-Disq1dLW.js"></script>
-    <link rel="stylesheet" crossorigin href="/nila-the-seeker/assets/index-CuWIuw1W.css">
+    <script type="module" crossorigin src="/nila-the-seeker/assets/index-C28g7sZo.js"></script>
+    <link rel="stylesheet" crossorigin href="/nila-the-seeker/assets/index-DG9kAnGV.css">
   </head>
   <body>
     <div role="alert" id="save"></div>
@@ -149,13 +149,21 @@
         </div>
       </div>
       <div id="update" role="status"></div>
+      <button id="resume" class="pill" hidden>Resume story</button>
       <details id="rooms">
         <summary>Rooms</summary>
+        <h3>Story</h3>
         <button id="galley">1 · The Galley</button>
         <button id="garden">2 · Roof Garden</button>
         <button id="chart">3 · Chart Room</button>
         <button id="bunks">4 · Bunks</button>
         <button id="landing">5 · Landing</button>
+        <h3>Replay</h3>
+        <p>
+          Each replay saves separately. Only story finds and postcards go in
+          your Journal.
+        </p>
+        <div id="replays"></div>
       </details>
       <button id="listen" class="pill" hidden>Replay conversation</button>
       <div id="postcards"></div>
