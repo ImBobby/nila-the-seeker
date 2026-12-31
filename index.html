@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Nila the Seeker · Room for the Tide · Galley</title>
+
+    <meta name="theme-color" content="#c2e3d5" />
+    <link rel="manifest" href="/nila-the-seeker/game.webmanifest" />
+    <link rel="apple-touch-icon" href="/nila-the-seeker/icon-180.png" />
+    <link rel="icon" href="/nila-the-seeker/icon-192.png" />
+    <script type="module" crossorigin src="/nila-the-seeker/assets/index-D2nSWcgo.js"></script>
+    <link rel="stylesheet" crossorigin href="/nila-the-seeker/assets/index-bSrf1Et9.css">
+  </head>
+  <body>
+    <div role="alert" id="save"></div>
+
+    <main>
+      <header>
+        <div id="status">
+          <div><small>ROOM 1 OF 5</small><strong>The Galley</strong></div>
+          <span id="count" aria-live="polite"></span>
+        </div>
+        <button id="book" class="pill">Journal</button>
+      </header>
+      <section><div id="scene"></div></section>
+      <footer>
+        <button id="note" aria-live="polite" title="Dismiss message"></button>
+        <div id="row">
+          <button
+            id="toggle"
+            class="pill"
+            aria-label="Hide item tray"
+            aria-expanded="true"
+          >
+            ⌄
+          </button>
+          <nav aria-label="Choose an item for a hint"></nav>
+          <button id="hint" class="pill">✧ Hint</button>
+        </div>
+      </footer>
+    </main>
+    <dialog>
+      <strong>The Galley</strong>
+      <article></article>
+      <details>
+        <summary>Install &amp; offline play</summary>
+        <p id="offline" role="status">Checking offline availability…</p>
+        <button id="retry" hidden>Retry download</button>
+        <p>
+          On iPhone, use Safari’s Share menu and choose Add to Home Screen. On
+          Android, choose Install app in the browser menu. Launch the installed
+          game online once and wait for Ready offline.
+        </p>
+        <p>
+          Progress stays in this browser or installation. Clearing site data can
+          erase it.
+        </p>
+      </details>
+      <button class="pill" id="back">Back</button>
+      <button id="reset">Restart scene</button>
+    </dialog>
+  </body>
+</html>
